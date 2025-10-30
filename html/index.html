@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML ve CSS Temelleri Kartı</title>
+    <style>
+        body {
+            background-color: #fde68a;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px;
+        }
+
+        .card {
+            max-width: 360px;
+            background-color: #ffffff;
+            border-radius: 16px;
+            border: 2px solid #000;
+            box-shadow: 10px 10px 0px #000000; 
+            overflow: hidden; 
+        }
+
+        .card-image-container img {
+            width: 100%;
+            height: auto;
+            display: block;
+            background-color: #f0f0f0; 
+            min-height: 200px; 
+        }
+
+        .card-content {
+            padding: 24px;
+        }
+
+        .card-tag {
+            display: inline-block;
+            background-color: #fde68a; 
+            color: #000;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .card-date {
+            font-size: 14px;
+            color: #555;
+            margin-top: 16px;
+        }
+
+        .card-title {
+            font-size: 24px;
+            font-weight: bold;
+            color: #000;
+            margin-top: 8px;
+            margin-bottom: 12px;
+        }
+
+        .card-description {
+            font-size: 16px;
+            color: #333;
+            line-height: 1.5;
+            margin-bottom: 24px;
+        }
+
+        .card-author {
+            display: flex;
+            align-items: center;
+        }
+
+        .author-avatar {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            margin-right: 12px
+            background-color: #ddd;
+        }
+        
+        .author-avatar img {
+             width: 100%;
+             height: 100%;
+             border-radius: 50%;
+             object-fit: cover;
+        }
+
+        .author-name {
+            font-size: 16px;
+            font-weight: bold;
+            color: #000;
+        }
+    </style>
+</head>
+<body>
+
+    <article class="card">
+        
+        <div class="card-image-container">
+            <img src="Ekran görüntüsü 2025-10-29 204848.png" alt="kod fotağrafı">
+        </div>
+
+        <div class="card-content">
+            
+            <span class="card-tag">Öğrenme</span>
+
+            <p class="card-date">21 Aralık 2023'te yayınlandı</p>
+
+            <h2 class="card-title">HTML ve CSS temelleri</h2>
+
+            <p class="card-description">
+                Bu diller her web sitesinin omurgasını oluşturur, yapıyı, içeriği ve sunumu tanımlar.
+            </p>
+
+            <div class="card-author">
+                <div class="author-avatar">
+                    <img src="Ekran görüntüsü 2025-10-29 204845.png" alt="Greg Hooper profil fotağrafı">
+                </div>
+                <span class="author-name">Greg Hooper</span>
+            </div>
+
+        </div>
+
+    </article>
+    </body>
+</html>

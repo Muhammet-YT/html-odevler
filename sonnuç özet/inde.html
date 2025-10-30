@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sonuç Özeti Bileşeni</title>
+    <style>
+        body {
+            font-family: 'Hanken Grotesk', sans-serif;
+            background-color: #f7f8ff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh; 
+            margin: 0;
+        }
+
+        .results-summary-card {
+            display: flex; 
+            max-width: 736px; 
+            width: 100%;
+            background-color: #ffffff; 
+            border-radius: 32px; 
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05); 
+            overflow: hidden; 
+        }
+
+        .results-panel {
+            flex: 1; 
+            background: linear-gradient(to bottom, #6a34ff, #3e2fec); 
+            border-radius: 32px;
+            color: #ffffff;
+            padding: 40px;
+            text-align: center;
+            
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .results-panel h3 {
+            font-size: 24px;
+            color: #c8bfff;
+            font-weight: 700;
+            margin: 0 0 30px 0;
+        }
+
+        .score-circle {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%; 
+            background: linear-gradient(to bottom, #4e29c7, #3b28b4 90%); 
+            
+           
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 24px;
+        }
+
+        .score-number {
+            font-size: 72px;
+            font-weight: 800;
+            line-height: 1; 
+        }
+
+        .score-of {
+            font-size: 18px;
+            color: #a99dfc;
+            font-weight: 500;
+        }
+
+        .score-rating {
+            font-size: 32px;
+            font-weight: 700;
+            margin: 16px 0 10px 0;
+        }
+
+        .score-description {
+            font-size: 18px;
+            color: #c8bfff;
+            max-width: 260px; 
+            line-height: 1.4;
+        }
+
+        .summary-panel {
+            flex: 1; 
+            padding: 40px;
+        }
+
+        .summary-panel h3 {
+            font-size: 24px;
+            color: #303b59;
+            font-weight: 800;
+            margin: 0 0 24px 0;
+        }
+
+        
+        .summary-list {
+            list-style: none; 
+            padding: 0;
+            margin: 0;
+        }
+
+        .summary-item {
+            display: flex; 
+            justify-content: space-between;
+            align-items: center;
+            padding: 16px;
+            border-radius: 12px;
+            margin-bottom: 16px;
+        }
+
+        
+        .item-title {
+            display: flex;
+            align-items: center;
+            font-weight: 700;
+        }
+        
+        .item-title img, .item-title span {
+            margin-right: 12px;
+        }
+
+       
+        .item-score {
+            font-size: 18px;
+            font-weight: 700;
+            color: #303b59; 
+        }
+
+        .item-score span {
+            color: #8f8f9c;
+            font-weight: 500;
+        }
+
+        
+        .item-reaction {
+            background-color: #fff6f5;
+            color: #ff5555;
+        }
+        .item-memory {
+            background-color: #fffbf2;
+            color: #ffb21e;
+        }
+        .item-verbal {
+            background-color: #f2fafa;
+            color: #00bb8f;
+        }
+        .item-visual {
+            background-color: #f3f3fd;
+            color: #1125d6;
+        }
+
+        
+        .continue-button {
+            width: 100%;
+            padding: 16px;
+            border: none;
+            border-radius: 30px; 
+            background-color: #303b59; 
+            color: #ffffff;
+            font-size: 18px;
+            font-weight: 700;
+            cursor: pointer;
+            margin-top: 24px;
+            transition: background-color 0.3s ease;
+        }
+
+        .continue-button:hover {
+            background: linear-gradient(to bottom, #6a34ff, #3e2fec); 
+        }
+        
+
+    </style>
+</head>
+<body>
+
+    <main class="results-summary-card">
+
+        <section class="results-panel">
+            <h3>Your Result</h3>
+
+            <div class="score-circle">
+                <div class="score-number">76</div>
+                <div class="score-of">of 100</div>
+            </div>
+
+            <h4 class="score-rating">Great</h4>
+            <p class="score-description">
+                You scored higher than 65% of the people who have taken these tests.
+            </p>
+        </section>
+
+        <section class="summary-panel">
+            <h3>Summary</h3>
+
+            <ul class="summary-list">
+                
+                <li class="summary-item item-reaction">
+                    <div class="item-title">
+                        <span>⚡️</span> <span>Reaction</span>
+                    </div>
+                    <div class="item-score">
+                        80 <span>/ 100</span>
+                    </div>
+                </li>
+
+                <li class="summary-item item-memory">
+                    <div class="item-title">
+                        <span>🧠</span> <span>Memory</span>
+                    </div>
+                    <div class="item-score">
+                        92 <span>/ 100</span>
+                    </div>
+                </li>
+
+                <li class="summary-item item-verbal">
+                    <div class="item-title">
+                        <span>🗣️</span> <span>Verbal</span>
+                    </div>
+                    <div class="item-score">
+                        61 <span>/ 100</span>
+                    </div>
+                </li>
+
+                <li class="summary-item item-visual">
+                    <div class="item-title">
+                        <span>👁️</span> <span>Visual</span>
+                    </div>
+                    <div class="item-score">
+                        73 <span>/ 100</span>
+                    </div>
+                </li>
+            </ul>
+
+            <button class="continue-button">Continue</button>
+        </section>
+
+    </main>
+    </body>
+</html>
